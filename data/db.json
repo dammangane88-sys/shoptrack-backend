@@ -1,0 +1,875 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nom": "Admin Royale",
+      "email": "admin@shoptrack.ci",
+      "password": "$2a$10$5N39vfwd7PMhz5.ZjiOx7eU9H/24L6FMDYyuS3PLQEm8nqU3ys1ve",
+      "role": "admin",
+      "boutique_id": null,
+      "created_at": "2026-03-05T13:29:16.415Z"
+    },
+    {
+      "id": 2,
+      "nom": "Mangane Dam ",
+      "email": "mangane17@live.fr",
+      "password": "$2a$10$bkZlxPE9cQYT.TU5ymWPa.pZeoZ8pntIRBXgdqn4c.gKByqlghfVK",
+      "role": "vendeur",
+      "boutique_id": 1,
+      "created_at": "2026-03-05T14:05:00.934Z"
+    },
+    {
+      "id": 3,
+      "nom": "KOUADIO LUCIE",
+      "email": "dammangane88@gmail.com",
+      "password": "$2a$10$861xH0f6DuquT1ZIslSEN.1bF.X1VYNUvdY7.83N1Mn.uCg7quINu",
+      "role": "vendeur",
+      "boutique_id": 2,
+      "created_at": "2026-03-05T16:18:27.428Z"
+    }
+  ],
+  "boutiques": [
+    {
+      "id": 1,
+      "nom": "Boutique Cocody",
+      "adresse": "Cocody Riviera",
+      "ville": "Abidjan",
+      "telephone": "+225 07 00 00 00",
+      "ca_mois": 0,
+      "created_at": "2026-03-05T13:29:16.420Z"
+    },
+    {
+      "id": 2,
+      "nom": "Boutique Plateau",
+      "adresse": "Rue du Commerce",
+      "ville": "Abidjan",
+      "telephone": "+225 07 11 11 11",
+      "ca_mois": 0,
+      "created_at": "2026-03-05T13:29:16.420Z"
+    }
+  ],
+  "employes": [],
+  "produits": [
+    {
+      "id": 1,
+      "nom": "Crème hydratante Royale",
+      "code_barre": "RSC001",
+      "categorie": "Soins visage",
+      "prix_achat": 3500,
+      "prix_vente": 7500,
+      "stock_actuel": 1,
+      "stock_min": 10,
+      "boutique_id": 1,
+      "created_at": "2026-03-05T13:29:16.422Z"
+    },
+    {
+      "id": 2,
+      "nom": "Parfum Élégance Gold",
+      "code_barre": "RSC002",
+      "categorie": "Parfumerie",
+      "prix_achat": 15000,
+      "prix_vente": 28000,
+      "stock_actuel": 6,
+      "stock_min": 5,
+      "boutique_id": 1,
+      "created_at": "2026-03-05T13:29:16.426Z"
+    },
+    {
+      "id": 3,
+      "nom": "Rouge à lèvres Nude",
+      "code_barre": "RSC003",
+      "categorie": "Maquillage",
+      "prix_achat": 1800,
+      "prix_vente": 3500,
+      "stock_actuel": 2,
+      "stock_min": 10,
+      "boutique_id": 1,
+      "created_at": "2026-03-05T13:29:16.428Z"
+    },
+    {
+      "id": 4,
+      "nom": "Fond de teint naturel",
+      "code_barre": "RSC004",
+      "categorie": "Maquillage",
+      "prix_achat": 5000,
+      "prix_vente": 9500,
+      "stock_actuel": 30,
+      "stock_min": 8,
+      "boutique_id": 2,
+      "created_at": "2026-03-05T13:29:16.430Z"
+    },
+    {
+      "id": 5,
+      "nom": "Huile de coco bio",
+      "code_barre": "RSC005",
+      "categorie": "Soins corps",
+      "prix_achat": 2500,
+      "prix_vente": 5000,
+      "stock_actuel": 3,
+      "stock_min": 10,
+      "boutique_id": 2,
+      "created_at": "2026-03-05T13:29:16.433Z"
+    },
+    {
+      "id": 6,
+      "nom": "Mascara Volume Max",
+      "code_barre": "RSC006",
+      "categorie": "Maquillage",
+      "prix_achat": 2200,
+      "prix_vente": 4500,
+      "stock_actuel": 0,
+      "stock_min": 5,
+      "boutique_id": 1,
+      "created_at": "2026-03-05T13:29:16.435Z"
+    },
+    {
+      "id": 7,
+      "nom": "Crème hydratante Royale",
+      "code_barre": "RSC001",
+      "categorie": "Soins visage",
+      "prix_achat": 3500,
+      "prix_vente": 7500,
+      "stock_actuel": 10,
+      "stock_min": 10,
+      "boutique_id": 2,
+      "created_at": "2026-03-05T16:11:20.226Z"
+    },
+    {
+      "id": 8,
+      "nom": "Gommage",
+      "code_barre": "RSC001",
+      "categorie": "Soins visage",
+      "prix_achat": 3500,
+      "prix_vente": 7500,
+      "stock_actuel": 50,
+      "stock_min": 10,
+      "boutique_id": 1,
+      "created_at": "2026-03-05T16:30:28.421Z"
+    },
+    {
+      "id": 9,
+      "nom": "Victoria Secret",
+      "code_barre": "RSC002",
+      "categorie": "Parfumerie",
+      "prix_achat": 15000,
+      "prix_vente": 28000,
+      "stock_actuel": 18,
+      "stock_min": 5,
+      "boutique_id": 1,
+      "created_at": "2026-03-05T16:30:28.424Z"
+    },
+    {
+      "id": 10,
+      "nom": "Rouge à lèvres",
+      "code_barre": "RSC003",
+      "categorie": "Maquillage",
+      "prix_achat": 1800,
+      "prix_vente": 3500,
+      "stock_actuel": 28,
+      "stock_min": 8,
+      "boutique_id": 1,
+      "created_at": "2026-03-05T16:30:28.425Z"
+    }
+  ],
+  "ventes": [
+    {
+      "id": 1,
+      "numero_facture": "RSC-01001",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Client",
+      "remise": 0,
+      "total": 15000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-02-27T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 2,
+          "prix_unitaire": 7500,
+          "total_ligne": 15000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "numero_facture": "RSC-01002",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 22500,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-02-27T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 3,
+          "prix_unitaire": 7500,
+          "total_ligne": 22500
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "numero_facture": "RSC-01003",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 84000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-02-27T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 3,
+          "prix_unitaire": 28000,
+          "total_ligne": 84000
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "numero_facture": "RSC-01004",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Awa Diallo",
+      "remise": 0,
+      "total": 84000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-02-28T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 3,
+          "prix_unitaire": 28000,
+          "total_ligne": 84000
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "numero_facture": "RSC-01005",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Paul Yao",
+      "remise": 0,
+      "total": 56000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-02-28T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 2,
+          "prix_unitaire": 28000,
+          "total_ligne": 56000
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "numero_facture": "RSC-01006",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 22500,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-01T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 3,
+          "prix_unitaire": 7500,
+          "total_ligne": 22500
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "numero_facture": "RSC-01007",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Client",
+      "remise": 0,
+      "total": 3500,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-01T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 3,
+          "nom_produit": "Rouge à lèvres Nude",
+          "quantite": 1,
+          "prix_unitaire": 3500,
+          "total_ligne": 3500
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "numero_facture": "RSC-01008",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Paul Yao",
+      "remise": 0,
+      "total": 7500,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-01T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 1,
+          "prix_unitaire": 7500,
+          "total_ligne": 7500
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "numero_facture": "RSC-01009",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Awa Diallo",
+      "remise": 0,
+      "total": 56000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-02T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 2,
+          "prix_unitaire": 28000,
+          "total_ligne": 56000
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "numero_facture": "RSC-01010",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Awa Diallo",
+      "remise": 0,
+      "total": 56000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-02T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 2,
+          "prix_unitaire": 28000,
+          "total_ligne": 56000
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "numero_facture": "RSC-01011",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Paul Yao",
+      "remise": 0,
+      "total": 7500,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-03T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 1,
+          "prix_unitaire": 7500,
+          "total_ligne": 7500
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "numero_facture": "RSC-01012",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 3500,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-03T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 3,
+          "nom_produit": "Rouge à lèvres Nude",
+          "quantite": 1,
+          "prix_unitaire": 3500,
+          "total_ligne": 3500
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "numero_facture": "RSC-01013",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Awa Diallo",
+      "remise": 0,
+      "total": 28000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-03T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 1,
+          "prix_unitaire": 28000,
+          "total_ligne": 28000
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "numero_facture": "RSC-01014",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 84000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-04T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 3,
+          "prix_unitaire": 28000,
+          "total_ligne": 84000
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "numero_facture": "RSC-01015",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 7500,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-04T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 1,
+          "prix_unitaire": 7500,
+          "total_ligne": 7500
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "numero_facture": "RSC-01016",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Awa Diallo",
+      "remise": 0,
+      "total": 7000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-05T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 3,
+          "nom_produit": "Rouge à lèvres Nude",
+          "quantite": 2,
+          "prix_unitaire": 3500,
+          "total_ligne": 7000
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "numero_facture": "RSC-01017",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 7000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-05T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 3,
+          "nom_produit": "Rouge à lèvres Nude",
+          "quantite": 2,
+          "prix_unitaire": 3500,
+          "total_ligne": 7000
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "numero_facture": "RSC-01018",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 7000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-05T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 3,
+          "nom_produit": "Rouge à lèvres Nude",
+          "quantite": 2,
+          "prix_unitaire": 3500,
+          "total_ligne": 7000
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "numero_facture": "RSC-01019",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Marie Koné",
+      "remise": 0,
+      "total": 56000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-05T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 2,
+          "prix_unitaire": 28000,
+          "total_ligne": 56000
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "numero_facture": "RSC-01020",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Awa Diallo",
+      "remise": 0,
+      "total": 84000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "created_at": "2026-03-05T13:29:16.438Z",
+      "lignes": [
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 3,
+          "prix_unitaire": 28000,
+          "total_ligne": 84000
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "numero_facture": "RSC-01021",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Client",
+      "remise": 0,
+      "total": 7500,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 1,
+          "prix_unitaire": 7500,
+          "total_ligne": 7500
+        }
+      ],
+      "created_at": "2026-03-05T14:02:03.632Z"
+    },
+    {
+      "id": 22,
+      "numero_facture": "RSC-01022",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "kouadio",
+      "remise": 0,
+      "total": 39000,
+      "mode_paiement": "especes",
+      "vendeur_id": 1,
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 1,
+          "prix_unitaire": 7500,
+          "total_ligne": 7500
+        },
+        {
+          "produit_id": 2,
+          "nom_produit": "Parfum Élégance Gold",
+          "quantite": 1,
+          "prix_unitaire": 28000,
+          "total_ligne": 28000
+        },
+        {
+          "produit_id": 3,
+          "nom_produit": "Rouge à lèvres Nude",
+          "quantite": 1,
+          "prix_unitaire": 3500,
+          "total_ligne": 3500
+        }
+      ],
+      "created_at": "2026-03-05T16:09:31.500Z"
+    },
+    {
+      "id": 23,
+      "numero_facture": "RSC-01023",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "LUC",
+      "remise": 0,
+      "total": 15500,
+      "mode_paiement": "especes",
+      "vendeur_id": 2,
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 1,
+          "prix_unitaire": 7500,
+          "total_ligne": 7500
+        },
+        {
+          "produit_id": 3,
+          "nom_produit": "Rouge à lèvres Nude",
+          "quantite": 1,
+          "prix_unitaire": 3500,
+          "total_ligne": 3500
+        },
+        {
+          "produit_id": 6,
+          "nom_produit": "Mascara Volume Max",
+          "quantite": 1,
+          "prix_unitaire": 4500,
+          "total_ligne": 4500
+        }
+      ],
+      "created_at": "2026-03-05T16:20:03.750Z"
+    },
+    {
+      "id": 24,
+      "numero_facture": "RSC-01024",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "client_nom": "Client",
+      "remise": 0,
+      "total": 50000,
+      "mode_paiement": "especes",
+      "vendeur_id": 2,
+      "lignes": [
+        {
+          "produit_id": 1,
+          "nom_produit": "Crème hydratante Royale",
+          "quantite": 2,
+          "prix_unitaire": 7500,
+          "total_ligne": 15000
+        },
+        {
+          "produit_id": 3,
+          "nom_produit": "Rouge à lèvres Nude",
+          "quantite": 1,
+          "prix_unitaire": 3500,
+          "total_ligne": 3500
+        },
+        {
+          "produit_id": 9,
+          "nom_produit": "Victoria Secret",
+          "quantite": 1,
+          "prix_unitaire": 28000,
+          "total_ligne": 28000
+        },
+        {
+          "produit_id": 10,
+          "nom_produit": "Rouge à lèvres",
+          "quantite": 1,
+          "prix_unitaire": 3500,
+          "total_ligne": 3500
+        }
+      ],
+      "created_at": "2026-03-05T16:54:38.103Z"
+    }
+  ],
+  "lignes_vente": [],
+  "transferts": [
+    {
+      "id": 1,
+      "produit_id": 1,
+      "produit_nom": "Crème hydratante Royale",
+      "quantite": 10,
+      "boutique_source": 1,
+      "boutique_dest": 2,
+      "motif": "achat",
+      "statut": "effectué",
+      "user_id": 1,
+      "created_at": "2026-03-05T16:11:20.228Z"
+    }
+  ],
+  "inventaires": [
+    {
+      "id": 1,
+      "boutique_id": 1,
+      "ecarts": [
+        {
+          "produit_id": 1,
+          "nom": "Crème hydratante Royale",
+          "stock_avant": 33,
+          "stock_apres": 4,
+          "ecart": -29
+        },
+        {
+          "produit_id": 2,
+          "nom": "Parfum Élégance Gold",
+          "stock_avant": 19,
+          "stock_apres": 10,
+          "ecart": -9
+        },
+        {
+          "produit_id": 3,
+          "nom": "Rouge à lèvres Nude",
+          "stock_avant": 7,
+          "stock_apres": 4,
+          "ecart": -3
+        },
+        {
+          "produit_id": 6,
+          "nom": "Mascara Volume Max",
+          "stock_avant": 25,
+          "stock_apres": 1,
+          "ecart": -24
+        }
+      ],
+      "nb_produits": 4,
+      "nb_ecarts": 4,
+      "user_id": 1,
+      "created_at": "2026-03-05T16:14:10.593Z"
+    },
+    {
+      "id": 2,
+      "boutique_id": 1,
+      "ecarts": [
+        {
+          "produit_id": 2,
+          "nom": "Parfum Élégance Gold",
+          "stock_avant": 10,
+          "stock_apres": 6,
+          "ecart": -4
+        },
+        {
+          "produit_id": 9,
+          "nom": "Victoria Secret",
+          "stock_avant": 20,
+          "stock_apres": 19,
+          "ecart": -1
+        },
+        {
+          "produit_id": 10,
+          "nom": "Rouge à lèvres",
+          "stock_avant": 30,
+          "stock_apres": 29,
+          "ecart": -1
+        }
+      ],
+      "nb_produits": 7,
+      "nb_ecarts": 3,
+      "user_id": 1,
+      "created_at": "2026-03-05T16:41:19.052Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "type": "alerte_stock",
+      "message": "Stock faible : Rouge à lèvres Nude (8 unités)",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "lue": true,
+      "created_at": "2026-03-05T13:29:16.437Z"
+    },
+    {
+      "id": 2,
+      "type": "alerte_stock",
+      "message": "Stock critique : Huile de coco bio (3 unités)",
+      "boutique_id": 2,
+      "boutique_nom": "Boutique Plateau",
+      "lue": true,
+      "created_at": "2026-03-05T13:29:16.437Z"
+    },
+    {
+      "id": 3,
+      "type": "alerte_stock",
+      "message": "Stock faible : Crème hydratante Royale (3 unité(s))",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "lue": true,
+      "created_at": "2026-03-05T16:20:03.741Z"
+    },
+    {
+      "id": 4,
+      "type": "alerte_stock",
+      "message": "Stock épuisé : Mascara Volume Max (0 unité(s))",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "lue": true,
+      "created_at": "2026-03-05T16:20:03.747Z"
+    },
+    {
+      "id": 5,
+      "type": "alerte_stock",
+      "message": "Stock faible : Crème hydratante Royale (1 unité(s))",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "lue": false,
+      "created_at": "2026-03-05T16:54:38.086Z"
+    },
+    {
+      "id": 6,
+      "type": "alerte_stock",
+      "message": "Stock faible : Rouge à lèvres Nude (2 unité(s))",
+      "boutique_id": 1,
+      "boutique_nom": "Boutique Cocody",
+      "lue": false,
+      "created_at": "2026-03-05T16:54:38.089Z"
+    }
+  ],
+  "trafic": [],
+  "counters": {
+    "vente": 1024
+  }
+}
